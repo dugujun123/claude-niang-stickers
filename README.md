@@ -2,6 +2,8 @@
 
 一套 16 张的 Claude 娘聊天表情，嘴上嫌弃你，手上还在帮你写代码。
 
+粉丝自制，不是 Anthropic 官方出品。
+
 ![预览](preview.png)
 
 ## 怎么用
@@ -35,4 +37,9 @@
 - 表情图片：CC BY-NC 4.0，个人使用、转发随意，不要拿去卖
 - 字体：站酷快乐体，SIL OFL 1.1，授权见 `sticker-maker/fonts/ZCOOLKuaiLe_OFL.txt`
 
-其他作品：[claude-pet](https://github.com/dugujun123/claude-pet)（Claude 娘桌面宠物）、[claude-baton](https://github.com/dugujun123/claude-baton)
+
+## 其他作品
+
+- [claude-niang-desktop](https://github.com/dugujun123/claude-niang-desktop)：Claude 娘桌宠，待在桌面上跟着 Claude Code 干活
+- [claude-pet](https://github.com/dugujun123/claude-pet)：Claude 娘侧边宠物，待在 Claude Code 侧边
+- [claude-baton](https://github.com/dugujun123/claude-baton)：主模型用不了时，把会话交给后台另一个 Agent 接着干
